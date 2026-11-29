@@ -625,7 +625,7 @@ export function ChatPanel({
 
         <div
           className={cn(
-            'relative flex w-full flex-col gap-2 rounded-3xl border border-(--md-sys-color-outline) bg-(--md-sys-color-surface-container) transition-[box-shadow] duration-[140ms] ease-[var(--motion-ease-out)]',
+            'relative flex w-full flex-col gap-2 rounded-3xl border border-(--md-sys-color-outline) bg-(--md-sys-color-surface-container-high) dark:bg-(--md-sys-color-surface-container-low) transition-[box-shadow] duration-[140ms] ease-[var(--motion-ease-out)]',
             isInputFocused &&
               'ring-1 ring-(--md-sys-color-primary)/20 ring-offset-1 ring-offset-(--md-sys-color-surface)/50'
           )}
